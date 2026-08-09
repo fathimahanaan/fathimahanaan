@@ -2,12 +2,12 @@
 
 ---
 
-## 🎓 About Me
-
-* Computer Science Student at **Ulster University**
-* Passionate about **Full-Stack Development & Scalable Software**
-* Currently learning **AI, Machine Learning, Deep Learning & Networking**
-* Exploring **Cloud Technologies with Azure**
+🎓 About Me
+Computer Science Graduate from Ulster University
+Passionate about Full-Stack Development & Scalable Software
+Experienced in AI, Machine Learning, Deep Learning & Networking
+Skilled in Cloud Technologies, including Microsoft Azure
+Interested in building efficient, scalable, and innovative software solutions
 
 ---
 
