@@ -1,172 +1,178 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:A2D2FF,50:FFC8DD,100:BDE0FE&height=200&section=header&text=Hi,%20I'm%20Hanaan%20♡&fontSize=45&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:93C5FD,50:C4B5FD,100:F9A8D4&height=220&section=header&text=Hanaan&fontSize=65&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=FULL%20STACK%20DEVELOPER&descAlignY=58&descSize=16"/>
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=500&size=22&duration=3000&pause=1000&color=77B5E8&center=true&vCenter=true&width=500&lines=Full+Stack+Developer+♡;First-Class+Computing+Science+Graduate;AI+%26+Cloud+Enthusiast;Currently+Building+Flowt;Always+Learning%2C+Always+Building" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3500&pause=1000&color=A78BFA&center=true&vCenter=true&width=500&lines=Hello+world%2C+I'm+Hanaan+%E2%9C%A7;Full+Stack+Developer;AI+%26+Cloud+Enthusiast;Building+Flowt;Always+learning.+Always+creating."/>
 
 <br>
 
-<img src="https://komarev.com/ghpvc/?username=fathimahanaan&color=ffafcc&style=flat-square&label=Profile+Views" />
+<img src="https://komarev.com/ghpvc/?username=fathimahanaan&color=c4b5fd&style=flat-square&label=Profile+views"/>
 
 </div>
 
 <br>
 
-## 🩵 About Me
+## ✦ About Me
 
-🎓 First-Class Computing Science graduate from **Ulster University**
+I'm **Hanaan**, a First-Class Computing Science graduate from
+**Ulster University**, based in Northern Ireland, UK.
 
-💻 Full-Stack Developer with a year of professional industry experience
+I enjoy building full-stack applications, exploring artificial
+intelligence and turning ideas into meaningful digital products.
 
-🚀 Developer at **Flowt**, an AI-powered marketing platform
-
-🧠 Experienced in **AI, Machine Learning, Deep Learning & Networking**
-
-☁️ Skilled in **Cloud Computing & Microsoft Azure**
-
-🌱 Currently exploring **AI Agents, AWS & Scalable Software Architecture**
-
-📍 Based in Northern Ireland, UK
-
-☕ Turning ideas into code, one bug at a time.
+- 🎓 First-Class Honours with Distinction in Professional Practice
+- 💻 One year of professional full-stack development experience
+- 🚀 Co-founder and developer at **Flowt**
+- ☁️ Exploring cloud architecture, AWS and AI agents
+- 🧠 Interested in machine learning, deep learning and networking
 
 <br>
 
-<div align="center">
-
-🩵 ──────── ୨୧ ──────── 🩷
-
-</div>
-
-## 🦋 Tech Stack
+## ✦ Tech Stack
 
 <div align="center">
 
-#### 🩷 Languages
+**Languages**
+
+<br>
 
 <img src="https://skillicons.dev/icons?i=js,ts,python,java,html,css&theme=light"/>
 
-#### 🩵 Frontend
+<br><br>
 
-<img src="https://skillicons.dev/icons?i=react,angular,nextjs,tailwind&theme=light"/>
+**Frontend**
 
-#### 🌸 Backend & Databases
+<br>
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,angular,tailwind&theme=light"/>
+
+<br><br>
+
+**Backend & Databases**
+
+<br>
 
 <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,flask,mongodb,mysql,postgres,prisma&theme=light"/>
 
-#### ☁️ Cloud & Development Tools
+<br><br>
+
+**Cloud & Tools**
+
+<br>
 
 <img src="https://skillicons.dev/icons?i=azure,docker,git,github,vscode,postman,kali&theme=light"/>
 
 <br><br>
 
-<img src="https://img.shields.io/badge/Wireshark-A2D2FF?style=for-the-badge&logo=wireshark&logoColor=405570"/>
-<img src="https://img.shields.io/badge/Machine_Learning-FFC8DD?style=for-the-badge&logoColor=405570"/>
-<img src="https://img.shields.io/badge/Artificial_Intelligence-BDE0FE?style=for-the-badge&logoColor=405570"/>
+<img src="https://img.shields.io/badge/Machine_Learning-C4B5FD?style=for-the-badge&logoColor=37305C"/>
+<img src="https://img.shields.io/badge/Artificial_Intelligence-F9A8D4?style=for-the-badge&logoColor=37305C"/>
+<img src="https://img.shields.io/badge/Wireshark-93C5FD?style=for-the-badge&logo=wireshark&logoColor=37305C"/>
 
 </div>
 
 <br>
 
-<div align="center">
+## ✦ Selected Projects
 
-🩷 ──────── ୨୧ ──────── 🩵
+<table>
+<tr>
+<td width="50%" valign="top">
 
-</div>
+### 🪻 Flowt
 
-## 🎀 Featured Projects
+An AI-powered marketing platform for small businesses, combining
+strategy generation, content creation and marketing automation.
 
-### 🩵 Flowt — AI Marketing Platform
+`Next.js` `NestJS` `TypeScript` `PostgreSQL` `Prisma`
 
-An AI-powered marketing platform helping small businesses build
-marketing strategies, create content and manage their digital presence.
-
-`Next.js` `NestJS` `TypeScript` `PostgreSQL` `Prisma` `AI`
+</td>
+<td width="50%" valign="top">
 
 ### ☁️ Multimedia Cloud Platform
 
-A cloud-native application enabling users to securely upload, store,
-manage and share multimedia content using Microsoft Azure services.
+A cloud-native platform for securely uploading, managing and
+sharing multimedia content using Microsoft Azure.
 
-`Azure Blob Storage` `Cosmos DB` `Azure Logic Apps`
+`Azure` `Blob Storage` `Cosmos DB` `Logic Apps`
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
 
 ### 🌱 Carbon Emission Tracker
 
-A MERN-stack application that calculates carbon emissions, predicts
-future emissions using linear regression and visualises environmental
-impact through interactive dashboards and sustainability analytics.
+A sustainability application featuring carbon footprint
+calculations, predictive analytics, interactive dashboards
+and emission forecasting.
 
-`React` `Node.js` `Express` `MongoDB` `Machine Learning`
+`React` `Node.js` `MongoDB` `Machine Learning`
+
+</td>
+<td width="50%" valign="top">
 
 ### 📚 E-Learning Platform
 
-A full-stack learning platform featuring course management, student
-progress tracking, real-time messaging, facial recognition, quizzes,
-role-based authentication and administrative dashboards.
+A learning platform with real-time messaging, facial recognition,
+course management, assessments and student progress tracking.
 
-`Full Stack` `WebSockets` `JWT` `Facial Recognition` `RBAC`
+`WebSockets` `JWT` `RBAC` `Facial Recognition`
+
+</td>
+</tr>
+
+<tr>
+<td colspan="2" valign="top">
 
 ### 🍰 Recipe App
 
-A responsive web application for discovering, creating, sharing and
-saving favourite recipes, with recipe search and meal inspiration.
+A responsive full-stack application for discovering, creating,
+sharing and saving recipes, with personalised favourites
+and recipe search.
 
 `Angular` `Flask` `Python` `MongoDB` `JWT`
 
+</td>
+</tr>
+</table>
+
 <br>
 
-<div align="center">
-
-🩵 ──────── ୨୧ ──────── 🩷
-
-</div>
-
-## 📊 GitHub Stats
+## ✦ GitHub Analytics
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=fathimahanaan&show_icons=true&hide_border=true&bg_color=F0F8FF&title_color=629FD4&icon_color=FF8FB8&text_color=526D82&border_radius=15"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=fathimahanaan&show_icons=true&hide_border=true&bg_color=F5F3FF&title_color=8B5CF6&icon_color=EC8DB8&text_color=64748B&border_radius=16"/>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fathimahanaan&layout=compact&hide_border=true&bg_color=FFF0F6&title_color=E681A8&text_color=526D82&border_radius=15"/>
+<img width="44%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fathimahanaan&layout=compact&hide_border=true&bg_color=FDF2F8&title_color=DB88AD&text_color=64748B&border_radius=16"/>
 
 <br><br>
 
-<img src="https://streak-stats.demolab.com?user=fathimahanaan&hide_border=true&border_radius=15&background=F0F8FF&ring=FFAFCC&fire=FF8FB8&currStreakLabel=629FD4&sideLabels=629FD4&dates=8B9EB5&currStreakNum=526D82&sideNums=526D82"/>
+<img width="65%" src="https://streak-stats.demolab.com?user=fathimahanaan&hide_border=true&border_radius=16&background=EFF6FF&ring=C4B5FD&fire=F9A8D4&currStreakLabel=8B5CF6&sideLabels=729EDB&dates=94A3B8&currStreakNum=64748B&sideNums=64748B"/>
+
+<br><br>
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=fathimahanaan&bg_color=F5F3FF&color=8B5CF6&line=C4B5FD&point=F9A8D4&area=true&area_color=93C5FD&hide_border=true&radius=16&custom_title=Contribution%20Activity"/>
 
 </div>
 
 <br>
 
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=fathimahanaan&bg_color=F0F8FF&color=629FD4&line=FFAFCC&point=629FD4&area=true&area_color=FFC8DD&hide_border=true&radius=16"/>
-
-</div>
-
-<br>
-
-<div align="center">
-
-🩷 ──────── ୨୧ ──────── 🩵
-
-</div>
-
-## 💌 Connect With Me
+## ✦ Let's Connect
 
 <div align="center">
 
 <a href="https://www.linkedin.com/in/fathima-hanaan-fh/">
-<img src="https://img.shields.io/badge/LinkedIn-A2D2FF?style=for-the-badge&logo=linkedin&logoColor=405570"/>
+<img src="https://img.shields.io/badge/LinkedIn-93C5FD?style=for-the-badge&logo=linkedin&logoColor=37305C"/>
 </a>
 
 <a href="https://instagram.com/fathimahanaan">
-<img src="https://img.shields.io/badge/Instagram-FFAFCC?style=for-the-badge&logo=instagram&logoColor=405570"/>
+<img src="https://img.shields.io/badge/Instagram-F9A8D4?style=for-the-badge&logo=instagram&logoColor=37305C"/>
 </a>
 
 <a href="mailto:hanaanfh764@icloud.com">
-<img src="https://img.shields.io/badge/Email-BDE0FE?style=for-the-badge&logo=icloud&logoColor=405570"/>
+<img src="https://img.shields.io/badge/Email-C4B5FD?style=for-the-badge&logo=icloud&logoColor=37305C"/>
 </a>
 
 </div>
@@ -175,12 +181,12 @@ saving favourite recipes, with recipe search and meal inspiration.
 
 <div align="center">
 
-### ૮ ˶ᵔ ᵕ ᵔ˶ ა
+✧ ˚  ·  .  ✦  .  ·  ˚ ✧
 
-*Probably fixing a bug I created five minutes ago.*
+*Somewhere between creativity and code.*
 
-🩵 **Thanks for stopping by!** 🩷
+♡ 
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FFC8DD,50:A2D2FF,100:FFC8DD&height=130&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:F9A8D4,50:C4B5FD,100:93C5FD&height=130&section=footer"/>
