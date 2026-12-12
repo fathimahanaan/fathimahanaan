@@ -18,7 +18,7 @@
 
 💻 Full-Stack Developer with a year of professional industry experience
 
-🚀 Co-founder & Developer at **Flowt**, an AI-powered marketing platform
+🚀 Developer at **Flowt**, an AI-powered marketing platform
 
 🧠 Experienced in **AI, Machine Learning, Deep Learning & Networking**
 
