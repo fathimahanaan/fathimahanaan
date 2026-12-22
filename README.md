@@ -23,21 +23,33 @@
 
 <a name="about-me"></a>
 
-<img src="./assets/im-ok.webp" width="270" align="left" alt="Cartoon girl face down on her laptop, giving an OK sign. Text says: I'm OK!"/>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/about-dark.svg"/>
-  <img src="./assets/about-light.svg" width="500" alt="Hey, I'm Hanaan! I'm a software engineer based in Northern Ireland, with a First-Class Honours degree in Computing Science from Ulster University and one year of professional full-stack development experience at Tron Digital. I enjoy building reliable applications using React, Angular, TypeScript, Node.js and Python, working across frontend development, backend systems, REST APIs and databases. Alongside software engineering, I have practical experience in AI, machine learning and deep learning, with additional knowledge of cloud computing and networking."/>
-</picture>
+<img src="./assets/im-ok.webp" width="30%" align="left" alt="Cartoon girl face down on her laptop, giving an OK sign. Text says: I'm OK!"/>
+
+### Hey, I'm Hanaan! 👋
+
+I'm a **software engineer** based in Northern Ireland, with a **First-Class Honours degree in Computing Science** from **Ulster University** and **one year of professional full-stack development experience** at **Tron Digital**.
+
+I enjoy building reliable applications using **React, Angular, TypeScript, Node.js** and **Python**, working across frontend development, backend systems, REST APIs and databases.
+
+Alongside software engineering, I have practical experience in **AI, machine learning** and **deep learning**, with additional knowledge of **cloud computing** and **networking**.
 
 <br clear="all"/>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/into-dark.svg"/><img src="./assets/into-light.svg" width="500" align="left" alt="What am I into? Software engineering first. I love turning an idea into something that works, like my e-learning platform with live messaging, my multimedia cloud platform on Azure, and a Carbon Emission Tracker that forecasts your next seven days. Then AI, machine learning and deep learning. I took a food photo classifier from 39% to 88% accuracy using transfer learning, and now I&#x27;m learning how ChatGPT-style models work by building an LLM from scratch. I like networking too. I&#x27;ve used Wireshark to look inside HTTP, DNS, Wi-Fi, 4G and 5G traffic, and I&#x27;ve worked with Kali Linux. Away from the screen, I&#x27;m usually skateboarding, travelling, gaming or playing carrom."/></picture>
-<img src="./assets/brain-loading.webp" width="270" align="right" alt="Cartoon girl with a coffee beside a pile of notes. Text says: brain loading, 2 percent"/>
+<img src="./assets/brain-loading.webp" width="30%" align="right" alt="Cartoon girl with a coffee beside a pile of notes. Text says: brain loading, 2 percent"/>
+
+### What am I into? ☕
+
+**Software engineering** first. I love turning an idea into something that works, like my **e-learning platform** with live messaging, my **multimedia cloud platform** on Azure, and a **Carbon Emission Tracker** that **forecasts your next seven days**.
+
+Then **AI, machine learning and deep learning**. I took a food photo classifier from **39% to 88% accuracy** using transfer learning, and now I'm learning how ChatGPT-style models work by **building an LLM from scratch**.
+
+I like **networking** too. I've used **Wireshark** to look inside HTTP, DNS, Wi-Fi, 4G and 5G traffic, and I've worked with **Kali Linux**.
+
+Away from the screen, I'm usually **skateboarding**, **travelling**, gaming or playing carrom.
 
 <br clear="all"/>
 
 <p align="left">
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://github.com/fathimahanaan/building-a-LLM-from-scratch">LLM from scratch</a> •
   <a href="https://github.com/fathimahanaan/AI-and-Computer-Vision">AI and computer vision</a> •
   <a href="https://github.com/fathimahanaan/carbonFE">Carbon Emission Tracker</a>
@@ -56,7 +68,7 @@
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fathimahanaan&layout=compact&hide_title=true&bg_color=00000000&text_color=8b949e&border_color=3d444d&border_radius=8" alt="Most used languages"/>
 </p>
 
- 
+---
 
 <a name="contact"></a>
 
