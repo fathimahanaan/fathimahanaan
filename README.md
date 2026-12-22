@@ -1,37 +1,39 @@
+<a id="top"></a>
+
+`hanaan@dev:~$ whoami`
+
 <div align="center">
 
-<img src="./software-engineer-banner.png" width="100%" alt="Hanaan — Software Engineer"/>
+<img src="./developer-banner.png" width="100%" alt="Hanaan — Software Engineer"/>
 
-[About](#about-me) · [Technical Skills](#technical-skills) · [Projects](#selected-projects) · [Activity](#github-analytics)
+<p>
+<a href="#about">About</a> · <a href="#technologies--tools">Tech Stack</a> · <a href="#selected-projects">Projects</a> · <a href="#github-activity">Activity</a> · <a href="#connect">Connect</a>
+</p>
 
-<a href="https://www.linkedin.com/in/fathima-hanaan-fh/"><img src="https://img.shields.io/badge/LinkedIn-800020?style=flat-square&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"/></a>
-<a href="https://instagram.com/fathimahanaan"><img src="https://img.shields.io/badge/Instagram-800020?style=flat-square&amp;logo=instagram&amp;logoColor=white" alt="Instagram"/></a>
-<a href="mailto:hanaanfh764@icloud.com"><img src="https://img.shields.io/badge/Email-800020?style=flat-square&amp;logo=icloud&amp;logoColor=white" alt="Email"/></a>
 <img src="https://komarev.com/ghpvc/?username=fathimahanaan&amp;color=800020&amp;style=flat-square&amp;label=Profile+Views" alt="Profile views"/>
+<img src="https://img.shields.io/github/followers/fathimahanaan?style=flat-square&amp;color=800020&amp;label=Followers" alt="GitHub followers"/>
 
 </div>
 
 ---
 
-## About Me
+## About
 
-<img align="right" width="175" src="./white-tulips.png" alt="White tulips"/>
+<img align="left" src="./developer-avatar.png" width="155" alt="Illustration of a software engineer at a laptop"/>
 
-Hi, I'm **Hanaan** — a First-Class Computing Science graduate from **Ulster University**, based in Northern Ireland, UK. I have one year of professional full-stack development experience and achieved a **Distinction in Professional Practice**.
+Hi, I'm **Hanaan**, a First-Class Computing Science graduate from **Ulster University** in Northern Ireland, UK. I have one year of professional experience in full-stack development and achieved a Distinction in Professional Practice.
 
-I enjoy building applications from the ground up, understanding how the different layers of a system work together and turning ideas into reliable, usable software.
+I enjoy building reliable applications, exploring how software systems work and solving practical problems through code.
 
 <br clear="all"/>
 
-### What interests me
+### What I work on
 
-My main interests are **full-stack software engineering, artificial intelligence and cloud technologies**. I am particularly interested in machine learning, deep learning and networking, and enjoy developing my understanding through practical projects.
-
-My approach is to keep learning, solve problems thoughtfully and build software that serves a real purpose.
+I'm interested in both the **frontend and backend** of applications, particularly APIs, databases, cloud technologies and artificial intelligence. I also explore machine learning, deep learning and networking through personal and academic projects.
 
 ---
 
-## Technical Skills
+## Technologies & Tools
 
 <div align="center">
 
@@ -74,8 +76,6 @@ My approach is to keep learning, solve problems thoughtfully and build software 
 ---
 
 ## Selected Projects
-
-A selection of my work across cloud computing, sustainability, online learning and full-stack application development.
 
 <table>
 <tr>
@@ -152,23 +152,29 @@ A responsive full-stack platform for discovering, creating, sharing and saving r
 
 ---
 
-## GitHub Analytics
+## GitHub Activity
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=fathimahanaan&amp;show_icons=true&amp;bg_color=800020&amp;title_color=FFFFFF&amp;icon_color=FFFFFF&amp;text_color=FFFFFF&amp;border_color=800020&amp;border_radius=10" alt="GitHub statistics"/>
-<img width="44%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fathimahanaan&amp;layout=compact&amp;bg_color=FFFFFF&amp;title_color=800020&amp;text_color=500014&amp;border_color=800020&amp;border_radius=10" alt="Most-used public repository languages"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=fathimahanaan&amp;show_icons=true&amp;bg_color=161B22&amp;title_color=F0F6FC&amp;icon_color=E16C87&amp;text_color=E6EDF3&amp;border_color=800020&amp;border_radius=8" alt="GitHub statistics"/>
+<img width="44%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fathimahanaan&amp;layout=compact&amp;bg_color=161B22&amp;title_color=F0F6FC&amp;text_color=E6EDF3&amp;border_color=800020&amp;border_radius=8" alt="Top public repository languages"/>
 
-<br/>
+<img width="75%" src="https://streak-stats.demolab.com?user=fathimahanaan&amp;border=800020&amp;border_radius=8&amp;background=161B22&amp;ring=E16C87&amp;fire=E16C87&amp;currStreakLabel=F0F6FC&amp;sideLabels=E6EDF3&amp;dates=ACB5BF&amp;currStreakNum=F0F6FC&amp;sideNums=F0F6FC" alt="Contribution streak"/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=fathimahanaan&amp;border=800020&amp;border_radius=10&amp;background=FFFFFF&amp;ring=800020&amp;fire=800020&amp;currStreakLabel=800020&amp;sideLabels=800020&amp;dates=500014&amp;currStreakNum=800020&amp;sideNums=800020" alt="Contribution streak"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=fathimahanaan&amp;bg_color=161B22&amp;color=E6EDF3&amp;line=E16C87&amp;point=FFFFFF&amp;area=true&amp;area_color=800020&amp;border_color=800020&amp;radius=8&amp;custom_title=Contribution%20Activity" alt="Contribution activity"/>
 
-<br/>
+</div>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=fathimahanaan&amp;bg_color=800020&amp;color=FFFFFF&amp;line=FFFFFF&amp;point=FFFFFF&amp;area=true&amp;area_color=A30D35&amp;border_color=800020&amp;radius=10&amp;custom_title=Contribution%20Activity" alt="Contribution activity"/>
+---
 
-<br/>
+## Connect
 
-<img src="./tulip-footer.png" width="100%" alt="Red and white tulips"/>
+<div align="center">
+
+<a href="https://www.linkedin.com/in/fathima-hanaan-fh/"><img src="https://img.shields.io/badge/LinkedIn-800020?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"/></a>
+<a href="https://instagram.com/fathimahanaan"><img src="https://img.shields.io/badge/Instagram-800020?style=for-the-badge&amp;logo=instagram&amp;logoColor=white" alt="Instagram"/></a>
+<a href="mailto:hanaanfh764@icloud.com"><img src="https://img.shields.io/badge/Email-800020?style=for-the-badge&amp;logo=icloud&amp;logoColor=white" alt="Email"/></a>
+
+[Back to top](#top)
 
 </div>
