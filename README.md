@@ -1,29 +1,13 @@
-
 <div align="center">
 
-<img src="./tulip-banner.png" width="100%" alt="Hanaan — Full Stack Developer"/>
+<img src="./software-engineer-banner.png" width="100%" alt="Hanaan — Software Engineer"/>
 
-<br/><br/>
+[About](#about-me) · [Technical Skills](#technical-skills) · [Projects](#selected-projects) · [Activity](#github-analytics)
 
-**Full-Stack Development · Artificial Intelligence · Cloud Computing**
-
-<br/>
-
-<a href="https://www.linkedin.com/in/fathima-hanaan-fh/">
-<img src="https://img.shields.io/badge/LinkedIn-800020?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://instagram.com/fathimahanaan">
-<img src="https://img.shields.io/badge/Instagram-800020?style=for-the-badge&logo=instagram&logoColor=white"/>
-</a>
-
-<a href="mailto:hanaanfh764@icloud.com">
-<img src="https://img.shields.io/badge/Email-800020?style=for-the-badge&logo=icloud&logoColor=white"/>
-</a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=fathimahanaan&color=800020&style=flat-square&label=Profile+Views"/>
+<a href="https://www.linkedin.com/in/fathima-hanaan-fh/"><img src="https://img.shields.io/badge/LinkedIn-800020?style=flat-square&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"/></a>
+<a href="https://instagram.com/fathimahanaan"><img src="https://img.shields.io/badge/Instagram-800020?style=flat-square&amp;logo=instagram&amp;logoColor=white" alt="Instagram"/></a>
+<a href="mailto:hanaanfh764@icloud.com"><img src="https://img.shields.io/badge/Email-800020?style=flat-square&amp;logo=icloud&amp;logoColor=white" alt="Email"/></a>
+<img src="https://komarev.com/ghpvc/?username=fathimahanaan&amp;color=800020&amp;style=flat-square&amp;label=Profile+Views" alt="Profile views"/>
 
 </div>
 
@@ -31,18 +15,19 @@
 
 ## About Me
 
-<img align="right" src="./white-tulips.png" width="190" alt="White tulip bouquet"/>
+<img align="right" width="175" src="./white-tulips.png" alt="White tulips"/>
 
-I'm **Hanaan**, a First-Class Computing Science graduate from **Ulster University**, based in Northern Ireland, United Kingdom.
+Hi, I'm **Hanaan** — a First-Class Computing Science graduate from **Ulster University**, based in Northern Ireland, UK. I have one year of professional full-stack development experience and achieved a **Distinction in Professional Practice**.
 
-I enjoy developing reliable full-stack applications and exploring artificial intelligence and emerging technologies.
-
-- First-Class Honours in Computing Science
-- Distinction in Professional Practice
-- One year of professional full-stack development experience
-- Interests in machine learning, deep learning and networking
+I enjoy building applications from the ground up, understanding how the different layers of a system work together and turning ideas into reliable, usable software.
 
 <br clear="all"/>
+
+### What interests me
+
+My main interests are **full-stack software engineering, artificial intelligence and cloud technologies**. I am particularly interested in machine learning, deep learning and networking, and enjoy developing my understanding through practical projects.
+
+My approach is to keep learning, solve problems thoughtfully and build software that serves a real purpose.
 
 ---
 
@@ -50,74 +35,39 @@ I enjoy developing reliable full-stack applications and exploring artificial int
 
 <div align="center">
 
-**Programming Languages**
+**Languages**
 
 <br/>
 
-<img src="https://img.shields.io/badge/JavaScript-800020?style=for-the-badge&logo=javascript&logoColor=white"/>
-<img src="https://img.shields.io/badge/TypeScript-800020?style=for-the-badge&logo=typescript&logoColor=white"/>
-<img src="https://img.shields.io/badge/Python-800020?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Java-800020?style=for-the-badge&logoColor=white"/>
-<img src="https://img.shields.io/badge/HTML5-800020?style=for-the-badge&logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/CSS3-800020?style=for-the-badge&logo=css3&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript-800020?style=flat-square&amp;logo=javascript&amp;logoColor=white" alt="JavaScript"/> <img src="https://img.shields.io/badge/TypeScript-800020?style=flat-square&amp;logo=typescript&amp;logoColor=white" alt="TypeScript"/> <img src="https://img.shields.io/badge/Python-800020?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/Java-800020?style=flat-square" alt="Java"/> <img src="https://img.shields.io/badge/HTML5-800020?style=flat-square&amp;logo=html5&amp;logoColor=white" alt="HTML5"/> <img src="https://img.shields.io/badge/CSS3-800020?style=flat-square&amp;logo=css3&amp;logoColor=white" alt="CSS3"/> 
 
-<br/><br/>
 
-**Frontend Development**
+**Frontend**
 
 <br/>
 
-<img src="https://img.shields.io/badge/React-500014?style=for-the-badge&logo=react&logoColor=white"/>
-<img src="https://img.shields.io/badge/Next.js-500014?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
-<img src="https://img.shields.io/badge/Angular-500014?style=for-the-badge&logo=angular&logoColor=white"/>
-<img src="https://img.shields.io/badge/Tailwind_CSS-500014?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
+<img src="https://img.shields.io/badge/React-800020?style=flat-square&amp;logo=react&amp;logoColor=white" alt="React"/> <img src="https://img.shields.io/badge/Next.js-800020?style=flat-square&amp;logo=nextdotjs&amp;logoColor=white" alt="Next.js"/> <img src="https://img.shields.io/badge/Angular-800020?style=flat-square&amp;logo=angular&amp;logoColor=white" alt="Angular"/> <img src="https://img.shields.io/badge/Tailwind_CSS-800020?style=flat-square&amp;logo=tailwindcss&amp;logoColor=white" alt="Tailwind CSS"/> 
 
-<br/><br/>
 
-**Backend Development**
+**Backend & Databases**
 
 <br/>
 
-<img src="https://img.shields.io/badge/Node.js-800020?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
-<img src="https://img.shields.io/badge/Express-800020?style=for-the-badge&logo=express&logoColor=white"/>
-<img src="https://img.shields.io/badge/NestJS-800020?style=for-the-badge&logo=nestjs&logoColor=white"/>
-<img src="https://img.shields.io/badge/Flask-800020?style=for-the-badge&logo=flask&logoColor=white"/>
+<img src="https://img.shields.io/badge/Node.js-800020?style=flat-square&amp;logo=nodedotjs&amp;logoColor=white" alt="Node.js"/> <img src="https://img.shields.io/badge/Express-800020?style=flat-square&amp;logo=express&amp;logoColor=white" alt="Express"/> <img src="https://img.shields.io/badge/NestJS-800020?style=flat-square&amp;logo=nestjs&amp;logoColor=white" alt="NestJS"/> <img src="https://img.shields.io/badge/Flask-800020?style=flat-square&amp;logo=flask&amp;logoColor=white" alt="Flask"/> <img src="https://img.shields.io/badge/PostgreSQL-800020?style=flat-square&amp;logo=postgresql&amp;logoColor=white" alt="PostgreSQL"/> <img src="https://img.shields.io/badge/MongoDB-800020?style=flat-square&amp;logo=mongodb&amp;logoColor=white" alt="MongoDB"/> <img src="https://img.shields.io/badge/MySQL-800020?style=flat-square&amp;logo=mysql&amp;logoColor=white" alt="MySQL"/> <img src="https://img.shields.io/badge/Prisma-800020?style=flat-square&amp;logo=prisma&amp;logoColor=white" alt="Prisma"/> 
 
-<br/><br/>
 
-**Databases**
+**Cloud & Tools**
 
 <br/>
 
-<img src="https://img.shields.io/badge/PostgreSQL-FFFFFF?style=for-the-badge&logo=postgresql&logoColor=800020"/>
-<img src="https://img.shields.io/badge/MongoDB-FFFFFF?style=for-the-badge&logo=mongodb&logoColor=800020"/>
-<img src="https://img.shields.io/badge/MySQL-FFFFFF?style=for-the-badge&logo=mysql&logoColor=800020"/>
-<img src="https://img.shields.io/badge/Prisma-FFFFFF?style=for-the-badge&logo=prisma&logoColor=800020"/>
+<img src="https://img.shields.io/badge/Azure-800020?style=flat-square" alt="Azure"/> <img src="https://img.shields.io/badge/Docker-800020?style=flat-square&amp;logo=docker&amp;logoColor=white" alt="Docker"/> <img src="https://img.shields.io/badge/Git-800020?style=flat-square&amp;logo=git&amp;logoColor=white" alt="Git"/> <img src="https://img.shields.io/badge/GitHub-800020?style=flat-square&amp;logo=github&amp;logoColor=white" alt="GitHub"/> <img src="https://img.shields.io/badge/VS_Code-800020?style=flat-square" alt="VS Code"/> <img src="https://img.shields.io/badge/Postman-800020?style=flat-square&amp;logo=postman&amp;logoColor=white" alt="Postman"/> <img src="https://img.shields.io/badge/Kali_Linux-800020?style=flat-square&amp;logo=kalilinux&amp;logoColor=white" alt="Kali Linux"/> <img src="https://img.shields.io/badge/Wireshark-800020?style=flat-square&amp;logo=wireshark&amp;logoColor=white" alt="Wireshark"/> 
 
-<br/><br/>
 
-**Cloud & Development Tools**
+**AI & ML**
 
 <br/>
 
-<img src="https://img.shields.io/badge/Microsoft_Azure-500014?style=for-the-badge&logoColor=white"/>
-<img src="https://img.shields.io/badge/Docker-500014?style=for-the-badge&logo=docker&logoColor=white"/>
-<img src="https://img.shields.io/badge/Git-500014?style=for-the-badge&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub-500014?style=for-the-badge&logo=github&logoColor=white"/>
-<img src="https://img.shields.io/badge/VS_Code-500014?style=for-the-badge&logoColor=white"/>
-<img src="https://img.shields.io/badge/Postman-500014?style=for-the-badge&logo=postman&logoColor=white"/>
-<img src="https://img.shields.io/badge/Kali_Linux-500014?style=for-the-badge&logo=kalilinux&logoColor=white"/>
-<img src="https://img.shields.io/badge/Wireshark-500014?style=for-the-badge&logo=wireshark&logoColor=white"/>
-
-<br/><br/>
-
-**Artificial Intelligence**
-
-<br/>
-
-<img src="https://img.shields.io/badge/Machine_Learning-800020?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Deep_Learning-800020?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Artificial_Intelligence-800020?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Artificial_Intelligence-800020?style=flat-square" alt="Artificial Intelligence"/> <img src="https://img.shields.io/badge/Machine_Learning-800020?style=flat-square" alt="Machine Learning"/> <img src="https://img.shields.io/badge/Deep_Learning-800020?style=flat-square" alt="Deep Learning"/> 
 
 </div>
 
@@ -125,42 +75,80 @@ I enjoy developing reliable full-stack applications and exploring artificial int
 
 ## Selected Projects
 
+A selection of my work across cloud computing, sustainability, online learning and full-stack application development.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<img src="./cover-cloud.png" width="100%" alt="Concept illustration: cloud multimedia storage"/>
+
 ### Multimedia Cloud Platform
 
-A cloud-native application for securely uploading, managing and sharing multimedia content using Microsoft Azure.
+A cloud-native platform for securely uploading, managing and sharing multimedia content through Microsoft Azure.
 
-<img src="https://img.shields.io/badge/Azure-800020?style=flat-square"/>
-<img src="https://img.shields.io/badge/Blob_Storage-800020?style=flat-square"/>
-<img src="https://img.shields.io/badge/Cosmos_DB-800020?style=flat-square"/>
-<img src="https://img.shields.io/badge/Logic_Apps-800020?style=flat-square"/>
+- Secure upload and storage of multimedia files
+- Management of stored content and sharing workflows
+- Cloud-based storage, database and workflow services
+
+**Stack:** Azure · Blob Storage · Cosmos DB · Logic Apps
+
+</td>
+<td width="50%" valign="top">
+
+<img src="./cover-carbon.png" width="100%" alt="Concept illustration: carbon emission analytics"/>
 
 ### Carbon Emission Tracker
 
-A sustainability application featuring carbon footprint calculations, predictive analytics, interactive dashboards and emission forecasting.
+A sustainability application designed to help users understand their carbon footprint and explore emission trends.
 
-<img src="https://img.shields.io/badge/React-800020?style=flat-square"/>
-<img src="https://img.shields.io/badge/Node.js-800020?style=flat-square"/>
-<img src="https://img.shields.io/badge/MongoDB-800020?style=flat-square"/>
-<img src="https://img.shields.io/badge/Machine_Learning-800020?style=flat-square"/>
+- Carbon footprint calculations
+- Interactive dashboards and data visualisation
+- Predictive analytics and emission forecasting using machine learning
+
+**Stack:** React · Node.js · MongoDB · Machine Learning
+
+[Frontend repository](https://github.com/fathimahanaan/carbonFE)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<img src="./cover-learning.png" width="100%" alt="Concept illustration: online learning"/>
 
 ### E-Learning Platform
 
-A learning platform with real-time messaging, facial recognition, course management, assessments and student progress tracking.
+An online learning application supporting course management, student progress tracking and collaborative learning.
 
-<img src="https://img.shields.io/badge/WebSockets-800020?style=flat-square"/>
-<img src="https://img.shields.io/badge/JWT-800020?style=flat-square"/>
-<img src="https://img.shields.io/badge/RBAC-800020?style=flat-square"/>
-<img src="https://img.shields.io/badge/Facial_Recognition-800020?style=flat-square"/>
+- Real-time messaging using WebSockets
+- Facial recognition features
+- Assessments, course management and student progress
+- JWT authentication and role-based access control
+
+**Stack:** WebSockets · JWT · RBAC · Facial Recognition
+
+</td>
+<td width="50%" valign="top">
+
+<img src="./cover-recipe.png" width="100%" alt="Concept illustration: recipe collection"/>
 
 ### Recipe App
 
-A responsive full-stack application for discovering, creating, sharing and saving recipes, with personalised favourites and search functionality.
+A responsive full-stack platform for discovering, creating, sharing and saving recipes.
 
-<img src="https://img.shields.io/badge/Angular-800020?style=flat-square"/>
-<img src="https://img.shields.io/badge/Flask-800020?style=flat-square"/>
-<img src="https://img.shields.io/badge/Python-800020?style=flat-square"/>
-<img src="https://img.shields.io/badge/MongoDB-800020?style=flat-square"/>
-<img src="https://img.shields.io/badge/JWT-800020?style=flat-square"/>
+- Recipe search, personalised favourites and recipe management
+- Recipe CRUD operations and paginated REST endpoints
+- User reviews and star ratings
+- JWT-based authentication
+
+**Stack:** Angular · Flask · Python · MongoDB · JWT
+
+[Frontend repository](https://github.com/fathimahanaan/angularRecipe) · [Backend coursework](https://github.com/fathimahanaan/pythonCourseWork1)
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -168,20 +156,19 @@ A responsive full-stack application for discovering, creating, sharing and savin
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=fathimahanaan&show_icons=true&bg_color=800020&title_color=FFFFFF&icon_color=FFFFFF&text_color=FFFFFF&border_color=800020&border_radius=10"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=fathimahanaan&amp;show_icons=true&amp;bg_color=800020&amp;title_color=FFFFFF&amp;icon_color=FFFFFF&amp;text_color=FFFFFF&amp;border_color=800020&amp;border_radius=10" alt="GitHub statistics"/>
+<img width="44%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fathimahanaan&amp;layout=compact&amp;bg_color=FFFFFF&amp;title_color=800020&amp;text_color=500014&amp;border_color=800020&amp;border_radius=10" alt="Most-used public repository languages"/>
 
-<img width="44%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fathimahanaan&layout=compact&bg_color=FFFFFF&title_color=800020&text_color=500014&border_color=800020&border_radius=10"/>
+<br/>
 
-<br/><br/>
+<img width="75%" src="https://streak-stats.demolab.com?user=fathimahanaan&amp;border=800020&amp;border_radius=10&amp;background=FFFFFF&amp;ring=800020&amp;fire=800020&amp;currStreakLabel=800020&amp;sideLabels=800020&amp;dates=500014&amp;currStreakNum=800020&amp;sideNums=800020" alt="Contribution streak"/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=fathimahanaan&hide_border=false&border=800020&border_radius=10&background=FFFFFF&ring=800020&fire=800020&currStreakLabel=800020&sideLabels=800020&dates=500014&currStreakNum=800020&sideNums=800020"/>
+<br/>
 
-<br/><br/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=fathimahanaan&amp;bg_color=800020&amp;color=FFFFFF&amp;line=FFFFFF&amp;point=FFFFFF&amp;area=true&amp;area_color=A30D35&amp;border_color=800020&amp;radius=10&amp;custom_title=Contribution%20Activity" alt="Contribution activity"/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=fathimahanaan&bg_color=800020&color=FFFFFF&line=FFFFFF&point=FFFFFF&area=true&area_color=A30D35&border_color=800020&radius=10&custom_title=Contribution%20Activity"/>
+<br/>
 
-<br/><br/>
-
-<img src="./tulip-footer.png" width="100%" alt="Red and white tulips on ivory linen"/>
+<img src="./tulip-footer.png" width="100%" alt="Red and white tulips"/>
 
 </div>
