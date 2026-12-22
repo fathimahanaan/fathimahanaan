@@ -54,17 +54,7 @@
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fathimahanaan&layout=compact&hide_title=true&bg_color=00000000&text_color=8b949e&border_color=3d444d&border_radius=8" alt="Most used languages"/>
 </p>
 
----
-
-<a name="projects"></a>
-
-<h3 align="center">📚 Projects</h3>
-
-<p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/projects-dark.svg"/><img src="./assets/projects-light.svg" width="100%" alt="Projects. Carbon Emission Tracker: 19-endpoint REST API with admin-only routes, Seven-day forecast for travel, food and energy, Live dashboards with daily and weekly charts, React, Node.js, Express, MongoDB. Recipe App: Search across 13,500 recipes by title or ingredient, 21-endpoint API for recipes, reviews and login, Logged-out tokens are blocked straight away, Angular, Flask, MongoDB. Multimedia Cloud Platform: Secure upload, management and sharing of media, Blob Storage for files, Cosmos DB for data, CI/CD through GitHub, Azure, Logic Apps, JavaScript. E-Learning Platform: Courses, assessments and progress tracking, Real-time messaging over WebSockets, Facial recognition and role-based access, WebSockets, JWT, RBAC."/></picture>
-</p>
-
----
+ 
 
 <a name="contact"></a>
 
