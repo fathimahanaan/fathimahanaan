@@ -25,7 +25,6 @@ I enjoy building full-stack applications, exploring artificial intelligence and 
 
 - ♡ First-Class Honours with Distinction in Professional Practice
 - ♡ One year of professional full-stack development experience
-- ♡ Exploring cloud architecture, AWS and AI agents
 - ♡ Interested in machine learning, deep learning and networking
 - ♡ Building **Flowt**, an AI-powered marketing platform
 
