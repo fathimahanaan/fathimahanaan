@@ -1,6 +1,7 @@
+
 <div align="center">
 
-<img src="./assets/tulip-banner.png" width="100%" alt="Hanaan — Full Stack Developer, framed by red and white tulips"/>
+<img src="./tulip-banner.png" width="100%" alt="Hanaan — Full Stack Developer"/>
 
 <br/><br/>
 
@@ -8,10 +9,19 @@
 
 <br/>
 
-<a href="https://www.linkedin.com/in/fathima-hanaan-fh/"><img src="https://img.shields.io/badge/LinkedIn-800020?style=flat-square&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"/></a>
-<a href="https://instagram.com/fathimahanaan"><img src="https://img.shields.io/badge/Instagram-800020?style=flat-square&amp;logo=instagram&amp;logoColor=white" alt="Instagram"/></a>
-<a href="mailto:hanaanfh764@icloud.com"><img src="https://img.shields.io/badge/Email-800020?style=flat-square&amp;logo=icloud&amp;logoColor=white" alt="Email"/></a>
-<img src="https://komarev.com/ghpvc/?username=fathimahanaan&amp;color=800020&amp;style=flat-square&amp;label=Profile+views" alt="Profile views"/>
+<a href="https://www.linkedin.com/in/fathima-hanaan-fh/">
+<img src="https://img.shields.io/badge/LinkedIn-800020?style=flat-square&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://instagram.com/fathimahanaan">
+<img src="https://img.shields.io/badge/Instagram-800020?style=flat-square&logo=instagram&logoColor=white"/>
+</a>
+
+<a href="mailto:hanaanfh764@icloud.com">
+<img src="https://img.shields.io/badge/Email-800020?style=flat-square&logo=icloud&logoColor=white"/>
+</a>
+
+<img src="https://komarev.com/ghpvc/?username=fathimahanaan&color=800020&style=flat-square&label=Profile+Views"/>
 
 </div>
 
@@ -19,7 +29,7 @@
 
 ## About Me
 
-<img align="right" src="./assets/white-tulips.png" width="170" alt="An arrangement of white tulips"/>
+<img align="right" src="./white-tulips.png" width="170" alt="White tulip bouquet"/>
 
 I'm **Hanaan**, a First-Class Computing Science graduate from **Ulster University**, based in Northern Ireland, United Kingdom.
 
@@ -40,31 +50,39 @@ I enjoy developing reliable full-stack applications and exploring artificial int
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=js,ts,python,java,html,css&amp;theme=light" alt="JavaScript, TypeScript, Python, Java, HTML and CSS"/>
+<br/>
+
+<img src="https://skillicons.dev/icons?i=js,ts,python,java,html,css&theme=light"/>
 
 <br/><br/>
 
 **Frontend**
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,angular,tailwind&amp;theme=light" alt="React, Next.js, Angular and Tailwind CSS"/>
+<br/>
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,angular,tailwind&theme=light"/>
 
 <br/><br/>
 
 **Backend & Databases**
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,flask,postgres,prisma,mongodb,mysql&amp;theme=light" alt="Node.js, Express, NestJS, Flask, PostgreSQL, Prisma, MongoDB and MySQL"/>
+<br/>
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,flask,postgres,prisma,mongodb,mysql&theme=light"/>
 
 <br/><br/>
 
 **Cloud & Tools**
 
-<img src="https://skillicons.dev/icons?i=azure,docker,git,github,vscode,postman,kali&amp;theme=light" alt="Azure, Docker, Git, GitHub, VS Code, Postman and Kali Linux"/>
+<br/>
+
+<img src="https://skillicons.dev/icons?i=azure,docker,git,github,vscode,postman,kali&theme=light"/>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/Machine_Learning-800020?style=flat-square" alt="Machine Learning"/>
-<img src="https://img.shields.io/badge/Artificial_Intelligence-A62639?style=flat-square" alt="Artificial Intelligence"/>
-<img src="https://img.shields.io/badge/Wireshark-800020?style=flat-square&amp;logo=wireshark&amp;logoColor=white" alt="Wireshark"/>
+<img src="https://img.shields.io/badge/Machine_Learning-800020?style=flat-square"/>
+<img src="https://img.shields.io/badge/Artificial_Intelligence-A62639?style=flat-square"/>
+<img src="https://img.shields.io/badge/Wireshark-800020?style=flat-square&logo=wireshark&logoColor=white"/>
 
 </div>
 
@@ -102,19 +120,20 @@ A responsive full-stack application for discovering, creating, sharing and savin
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=fathimahanaan&amp;show_icons=true&amp;bg_color=FFF9F3&amp;title_color=800020&amp;icon_color=A62639&amp;text_color=49352F&amp;border_color=E5C4C4&amp;border_radius=10" alt="GitHub statistics"/>
-<img width="44%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fathimahanaan&amp;layout=compact&amp;bg_color=FFF9F3&amp;title_color=800020&amp;text_color=49352F&amp;border_color=E5C4C4&amp;border_radius=10" alt="Most-used public repository languages"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=fathimahanaan&show_icons=true&bg_color=FFF9F3&title_color=800020&icon_color=A62639&text_color=49352F&border_color=E5C4C4&border_radius=10"/>
+
+<img width="44%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fathimahanaan&layout=compact&bg_color=FFF9F3&title_color=800020&text_color=49352F&border_color=E5C4C4&border_radius=10"/>
 
 <br/><br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=fathimahanaan&amp;hide_border=false&amp;border=E5C4C4&amp;border_radius=10&amp;background=FFF9F3&amp;ring=800020&amp;fire=A62639&amp;currStreakLabel=800020&amp;sideLabels=49352F&amp;dates=765357&amp;currStreakNum=800020&amp;sideNums=49352F" alt="Contribution streak"/>
+<img width="75%" src="https://streak-stats.demolab.com?user=fathimahanaan&hide_border=false&border=E5C4C4&border_radius=10&background=FFF9F3&ring=800020&fire=A62639&currStreakLabel=800020&sideLabels=49352F&dates=765357&currStreakNum=800020&sideNums=49352F"/>
 
 <br/><br/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=fathimahanaan&amp;bg_color=FFF9F3&amp;color=800020&amp;line=A62639&amp;point=800020&amp;area=true&amp;area_color=EACBCC&amp;border_color=E5C4C4&amp;radius=10&amp;custom_title=Contribution%20Activity" alt="Contribution activity"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=fathimahanaan&bg_color=FFF9F3&color=800020&line=A62639&point=800020&area=true&area_color=EACBCC&border_color=E5C4C4&radius=10&custom_title=Contribution%20Activity"/>
 
 <br/><br/>
 
-<img src="./assets/tulip-footer.png" width="100%" alt="Red and white tulips on ivory linen"/>
+<img src="./tulip-footer.png" width="100%" alt="Red and white tulips on ivory linen"/>
 
 </div>
