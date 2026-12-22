@@ -70,18 +70,7 @@ Away from the screen, I'm usually **skateboarding**, **travelling**, gaming or p
 
 ---
 
-<a name="contact"></a>
-
-<h3 align="center">🤍 Wanna Chat?</h3>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/fathima-hanaan-fh/"><img src="https://img.shields.io/badge/LinkedIn-Fathima_Hanaan-7F9AC8?style=for-the-badge" alt="LinkedIn: Fathima Hanaan"/></a>
-  <a href="mailto:hanaanfh764@icloud.com"><img src="https://img.shields.io/badge/Email-hanaanfh764@icloud.com-A98B6A?style=for-the-badge&logo=icloud&logoColor=white" alt="Email: hanaanfh764@icloud.com"/></a>
-  <br/>
-  <sub>I'm open to <b>graduate and junior software roles</b>. Let's talk.</sub>
-</p>
-
----
+ 
 
 <p align="center">
   <br/>
@@ -89,7 +78,6 @@ Away from the screen, I'm usually **skateboarding**, **travelling**, gaming or p
   <br/><br/>
   <i>"Romanticising life, one line of code at a time."</i>
   <br/><br/>
-  <a href="#top"><img src="https://img.shields.io/badge/Back%20to%20the%20Top-2d2d2d?style=for-the-badge&logo=github&logoColor=white" alt="Back to the top"/></a>
 </p>
 
 <img src="./assets/wave.svg" width="100%" alt=""/>
