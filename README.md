@@ -22,7 +22,6 @@ intelligence and turning ideas into meaningful digital products.
 
 - 🎓 First-Class Honours with Distinction in Professional Practice
 - 💻 One year of professional full-stack development experience
-- 🚀 Co-founder and developer at **Flowt**
 - ☁️ Exploring cloud architecture, AWS and AI agents
 - 🧠 Interested in machine learning, deep learning and networking
 
