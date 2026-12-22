@@ -6,7 +6,6 @@
   <img src="./assets/banner.webp" width="100%" alt="Hanaan, Developer"/>
   <a href="#about-me">About</a> •
   <a href="#what-i-do">What I Do</a> •
-  <a href="#projects">Projects</a> •
   <a href="#contact">Contact</a>
 </p>
 
@@ -25,7 +24,10 @@
 <a name="about-me"></a>
 
 <img src="./assets/im-ok.webp" width="270" align="left" alt="Cartoon girl face down on her laptop, giving an OK sign. Text says: I'm OK!"/>
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/about-dark.svg"/><img src="./assets/about-light.svg" width="500" alt="Hey, I&#x27;m Hanaan! I&#x27;m a software engineer from Northern Ireland with a First-Class degree in Computing Science and a year of professional experience at Tron Digital, building React apps, secure APIs and real-time chat. I work full stack, from database to browser, mostly in JavaScript, Python and Java. I also have some hands-on experience in AI, and I know my way around cloud and networking."/></picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/about-dark.svg"/>
+  <img src="./assets/about-light.svg" width="500" alt="Hey, I'm Hanaan! I'm a software engineer based in Northern Ireland, with a First-Class Honours degree in Computing Science from Ulster University and one year of professional full-stack development experience at Tron Digital. I enjoy building reliable applications using React, Angular, TypeScript, Node.js and Python, working across frontend development, backend systems, REST APIs and databases. Alongside software engineering, I have practical experience in AI, machine learning and deep learning, with additional knowledge of cloud computing and networking."/>
+</picture>
 
 <br clear="all"/>
 
