@@ -1,180 +1,93 @@
-<a id="top"></a>
+<a name="top"></a>
 
-`hanaan@dev:~$ whoami`
+<code>Hanaan@GitHub:~$ cat README.md</code>
 
-<div align="center">
-
-<img src="./developer-banner.png" width="100%" alt="Hanaan — Software Engineer"/>
-
-<p>
-<a href="#about">About</a> · <a href="#technologies--tools">Tech Stack</a> · <a href="#selected-projects">Projects</a> · <a href="#github-activity">Activity</a> · <a href="#connect">Connect</a>
+<p align="center">
+  <img src="./assets/banner.webp" width="100%" alt="Hanaan, Developer"/>
+  <a href="#about-me">About</a> •
+  <a href="#what-i-do">What I Do</a> •
+  <a href="#projects">Projects</a> •
+  <a href="#contact">Contact</a>
 </p>
 
-<img src="https://komarev.com/ghpvc/?username=fathimahanaan&amp;color=800020&amp;style=flat-square&amp;label=Profile+Views" alt="Profile views"/>
-<img src="https://img.shields.io/github/followers/fathimahanaan?style=flat-square&amp;color=800020&amp;label=Followers" alt="GitHub followers"/>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=fathimahanaan&label=Profile%20Views&color=5AAFE8&style=for-the-badge" alt="Profile views"/>
+  <img src="https://img.shields.io/github/followers/fathimahanaan?label=Followers&color=BBA8F7&style=for-the-badge" alt="Followers"/>
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Ffathimahanaan&query=%24.public_repos&label=Repositories&color=FFA6CB&style=for-the-badge" alt="Repositories"/>
+</p>
 
-</div>
+<p align="center">
+  <a href="https://www.linkedin.com/in/fathima-hanaan-fh/"><img src="https://img.shields.io/badge/LinkedIn-Fathima_Hanaan-8ECFF9?style=for-the-badge" alt="LinkedIn: Fathima Hanaan"/></a>
+  <a href="https://instagram.com/fathimahanaan"><img src="https://img.shields.io/badge/Instagram-@fathimahanaan-BBA8F7?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram: @fathimahanaan"/></a>
+  <a href="mailto:hanaanfh764@icloud.com"><img src="https://img.shields.io/badge/Email-hanaanfh764@icloud.com-FFA6CB?style=for-the-badge&logo=icloud&logoColor=white" alt="Email: hanaanfh764@icloud.com"/></a>
+</p>
 
----
+<a name="about-me"></a>
 
-## About
-
-<img align="left" src="./developer-avatar.png" width="155" alt="Illustration of a software engineer at a laptop"/>
-
-Hi, I'm **Hanaan**, a First-Class Computing Science graduate from **Ulster University** in Northern Ireland, UK. I have one year of professional experience in full-stack development and achieved a Distinction in Professional Practice.
-
-I enjoy building reliable applications, exploring how software systems work and solving practical problems through code.
+<img src="./assets/im-ok.webp" width="265" align="left" alt="Cartoon girl face down on her laptop, giving an OK sign. Text says: I'm OK!"/>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/about-dark.svg"/><img src="./assets/about-light.svg" width="500" alt="Hey, I&#x27;m Hanaan! I&#x27;m a full stack developer from Northern Ireland with a First-Class degree in Computing Science and a year of professional experience building web apps. I like working on the whole thing, from the database to the buttons people click. My main languages are JavaScript, Python and Java, and I&#x27;m learning NestJS right now."/></picture>
 
 <br clear="all"/>
 
-### What I work on
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/into-dark.svg"/><img src="./assets/into-light.svg" width="500" align="left" alt="What am I into? Outside of web apps, I&#x27;m into AI, machine learning and cloud. I&#x27;ve trained a neural network to sort recycling from photos, and I&#x27;m building an LLM from scratch to see what&#x27;s going on inside. For my final-year project I built a Carbon Emission Tracker that forecasts your next seven days of emissions. Away from the screen, I&#x27;m usually skateboarding, travelling or playing carrom."/></picture>
+<img src="./assets/brain-loading.webp" width="265" align="right" alt="Cartoon girl with a coffee beside a pile of notes. Text says: brain loading, 2 percent"/>
 
-I'm interested in both the **frontend and backend** of applications, particularly APIs, databases, cloud technologies and artificial intelligence. I also explore machine learning, deep learning and networking through personal and academic projects.
+<br clear="all"/>
 
----
+<p align="left">
+  <a href="https://github.com/fathimahanaan/building-a-LLM-from-scratch">LLM from scratch</a> •
+  <a href="https://github.com/fathimahanaan/AI-and-Computer-Vision">AI and computer vision</a> •
+  <a href="https://github.com/fathimahanaan/carbonFE">Carbon Emission Tracker</a>
+</p>
 
-## Technologies & Tools
-
-<div align="center">
-
-**Languages**
-
-<br/>
-
-<img src="https://img.shields.io/badge/JavaScript-800020?style=flat-square&amp;logo=javascript&amp;logoColor=white" alt="JavaScript"/> <img src="https://img.shields.io/badge/TypeScript-800020?style=flat-square&amp;logo=typescript&amp;logoColor=white" alt="TypeScript"/> <img src="https://img.shields.io/badge/Python-800020?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/Java-800020?style=flat-square" alt="Java"/> <img src="https://img.shields.io/badge/HTML5-800020?style=flat-square&amp;logo=html5&amp;logoColor=white" alt="HTML5"/> <img src="https://img.shields.io/badge/CSS3-800020?style=flat-square&amp;logo=css3&amp;logoColor=white" alt="CSS3"/> 
-
-
-**Frontend**
-
-<br/>
-
-<img src="https://img.shields.io/badge/React-800020?style=flat-square&amp;logo=react&amp;logoColor=white" alt="React"/> <img src="https://img.shields.io/badge/Next.js-800020?style=flat-square&amp;logo=nextdotjs&amp;logoColor=white" alt="Next.js"/> <img src="https://img.shields.io/badge/Angular-800020?style=flat-square&amp;logo=angular&amp;logoColor=white" alt="Angular"/> <img src="https://img.shields.io/badge/Tailwind_CSS-800020?style=flat-square&amp;logo=tailwindcss&amp;logoColor=white" alt="Tailwind CSS"/> 
-
-
-**Backend & Databases**
-
-<br/>
-
-<img src="https://img.shields.io/badge/Node.js-800020?style=flat-square&amp;logo=nodedotjs&amp;logoColor=white" alt="Node.js"/> <img src="https://img.shields.io/badge/Express-800020?style=flat-square&amp;logo=express&amp;logoColor=white" alt="Express"/> <img src="https://img.shields.io/badge/NestJS-800020?style=flat-square&amp;logo=nestjs&amp;logoColor=white" alt="NestJS"/> <img src="https://img.shields.io/badge/Flask-800020?style=flat-square&amp;logo=flask&amp;logoColor=white" alt="Flask"/> <img src="https://img.shields.io/badge/PostgreSQL-800020?style=flat-square&amp;logo=postgresql&amp;logoColor=white" alt="PostgreSQL"/> <img src="https://img.shields.io/badge/MongoDB-800020?style=flat-square&amp;logo=mongodb&amp;logoColor=white" alt="MongoDB"/> <img src="https://img.shields.io/badge/MySQL-800020?style=flat-square&amp;logo=mysql&amp;logoColor=white" alt="MySQL"/> <img src="https://img.shields.io/badge/Prisma-800020?style=flat-square&amp;logo=prisma&amp;logoColor=white" alt="Prisma"/> 
-
-
-**Cloud & Tools**
-
-<br/>
-
-<img src="https://img.shields.io/badge/Azure-800020?style=flat-square" alt="Azure"/> <img src="https://img.shields.io/badge/Docker-800020?style=flat-square&amp;logo=docker&amp;logoColor=white" alt="Docker"/> <img src="https://img.shields.io/badge/Git-800020?style=flat-square&amp;logo=git&amp;logoColor=white" alt="Git"/> <img src="https://img.shields.io/badge/GitHub-800020?style=flat-square&amp;logo=github&amp;logoColor=white" alt="GitHub"/> <img src="https://img.shields.io/badge/VS_Code-800020?style=flat-square" alt="VS Code"/> <img src="https://img.shields.io/badge/Postman-800020?style=flat-square&amp;logo=postman&amp;logoColor=white" alt="Postman"/> <img src="https://img.shields.io/badge/Kali_Linux-800020?style=flat-square&amp;logo=kalilinux&amp;logoColor=white" alt="Kali Linux"/> <img src="https://img.shields.io/badge/Wireshark-800020?style=flat-square&amp;logo=wireshark&amp;logoColor=white" alt="Wireshark"/> 
-
-
-**AI & ML**
-
-<br/>
-
-<img src="https://img.shields.io/badge/Artificial_Intelligence-800020?style=flat-square" alt="Artificial Intelligence"/> <img src="https://img.shields.io/badge/Machine_Learning-800020?style=flat-square" alt="Machine Learning"/> <img src="https://img.shields.io/badge/Deep_Learning-800020?style=flat-square" alt="Deep Learning"/> 
-
-</div>
+> [!NOTE]
+> I learn best by <b>building things</b>. When something doesn't make sense, I <b>take it apart</b>, make a <b>smaller version</b> and keep going until it does. Some of it ends up as a <b>proper project</b>, some stays in a <b>messy notebook</b>, and both teach me <b>something useful</b>.
 
 ---
 
-## Selected Projects
+<a name="what-i-do"></a>
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-<img src="./cover-cloud.png" width="100%" alt="Concept illustration: cloud multimedia storage"/>
-
-### Multimedia Cloud Platform
-
-A cloud-native platform for securely uploading, managing and sharing multimedia content through Microsoft Azure.
-
-- Secure upload and storage of multimedia files
-- Management of stored content and sharing workflows
-- Cloud-based storage, database and workflow services
-
-**Stack:** Azure · Blob Storage · Cosmos DB · Logic Apps
-
-</td>
-<td width="50%" valign="top">
-
-<img src="./cover-carbon.png" width="100%" alt="Concept illustration: carbon emission analytics"/>
-
-### Carbon Emission Tracker
-
-A sustainability application designed to help users understand their carbon footprint and explore emission trends.
-
-- Carbon footprint calculations
-- Interactive dashboards and data visualisation
-- Predictive analytics and emission forecasting using machine learning
-
-**Stack:** React · Node.js · MongoDB · Machine Learning
-
-[Frontend repository](https://github.com/fathimahanaan/carbonFE)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<img src="./cover-learning.png" width="100%" alt="Concept illustration: online learning"/>
-
-### E-Learning Platform
-
-An online learning application supporting course management, student progress tracking and collaborative learning.
-
-- Real-time messaging using WebSockets
-- Facial recognition features
-- Assessments, course management and student progress
-- JWT authentication and role-based access control
-
-**Stack:** WebSockets · JWT · RBAC · Facial Recognition
-
-</td>
-<td width="50%" valign="top">
-
-<img src="./cover-recipe.png" width="100%" alt="Concept illustration: recipe collection"/>
-
-### Recipe App
-
-A responsive full-stack platform for discovering, creating, sharing and saving recipes.
-
-- Recipe search, personalised favourites and recipe management
-- Recipe CRUD operations and paginated REST endpoints
-- User reviews and star ratings
-- JWT-based authentication
-
-**Stack:** Angular · Flask · Python · MongoDB · JWT
-
-[Frontend repository](https://github.com/fathimahanaan/angularRecipe) · [Backend coursework](https://github.com/fathimahanaan/pythonCourseWork1)
-
-</td>
-</tr>
-</table>
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/what-i-do-dark.svg"/><img src="./assets/what-i-do-light.svg" width="100%" alt="What I do. Frontend: React and Next.js, Angular and TypeScript, Tailwind CSS, HTML and CSS, Testing: Jasmine, Karma. Backend: Node.js, Express and NestJS, Python with Flask, REST APIs with JWT and role-based access, Databases: MongoDB, PostgreSQL, MySQL, Real-time chat with WebSockets. Cloud &amp; Tools: Cloud: Azure Blob Storage, Cosmos DB, Logic Apps, Deployment: Docker, GitHub CI/CD, API testing: Postman, Networking: Wireshark, Kali Linux. AI &amp; Machine Learning: Image classification with CNNs, Forecasting with linear regression, Decision trees and neural networks, Text tokenisation for LLMs."/></picture>
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=fathimahanaan&show_icons=true&hide_title=true&bg_color=00000000&icon_color=F274A8&text_color=8b949e&ring_color=9A86E8&border_color=3d444d&border_radius=8" alt="GitHub statistics"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fathimahanaan&layout=compact&hide_title=true&bg_color=00000000&text_color=8b949e&border_color=3d444d&border_radius=8" alt="Most used languages"/>
+</p>
 
 ---
 
-## GitHub Activity
+<a name="projects"></a>
 
-<div align="center">
+<h3 align="center">🪻 Projects</h3>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=fathimahanaan&amp;show_icons=true&amp;bg_color=161B22&amp;title_color=F0F6FC&amp;icon_color=E16C87&amp;text_color=E6EDF3&amp;border_color=800020&amp;border_radius=8" alt="GitHub statistics"/>
-<img width="44%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fathimahanaan&amp;layout=compact&amp;bg_color=161B22&amp;title_color=F0F6FC&amp;text_color=E6EDF3&amp;border_color=800020&amp;border_radius=8" alt="Top public repository languages"/>
-
-<img width="75%" src="https://streak-stats.demolab.com?user=fathimahanaan&amp;border=800020&amp;border_radius=8&amp;background=161B22&amp;ring=E16C87&amp;fire=E16C87&amp;currStreakLabel=F0F6FC&amp;sideLabels=E6EDF3&amp;dates=ACB5BF&amp;currStreakNum=F0F6FC&amp;sideNums=F0F6FC" alt="Contribution streak"/>
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=fathimahanaan&amp;bg_color=161B22&amp;color=E6EDF3&amp;line=E16C87&amp;point=FFFFFF&amp;area=true&amp;area_color=800020&amp;border_color=800020&amp;radius=8&amp;custom_title=Contribution%20Activity" alt="Contribution activity"/>
-
-</div>
+<p align="center">
+  <a href="https://github.com/fathimahanaan/carbonFE"><img src="https://img.shields.io/badge/Carbon_Tracker-React_+_Node.js-8ECFF9?style=for-the-badge" alt="Carbon Tracker: React + Node.js"/></a>
+  <img src="https://img.shields.io/badge/Cloud_Platform-Azure-BBA8F7?style=for-the-badge" alt="Cloud Platform: Azure"/>
+  <img src="https://img.shields.io/badge/E--Learning-WebSockets-FFA6CB?style=for-the-badge" alt="E--Learning: WebSockets"/>
+  <img src="https://img.shields.io/badge/Recipe_App-Angular_+_Flask-8ECFF9?style=for-the-badge" alt="Recipe App: Angular + Flask"/>
+</p>
 
 ---
 
-## Connect
+<a name="contact"></a>
 
-<div align="center">
+<h3 align="center">💜 Wanna Chat?</h3>
 
-<a href="https://www.linkedin.com/in/fathima-hanaan-fh/"><img src="https://img.shields.io/badge/LinkedIn-800020?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"/></a>
-<a href="https://instagram.com/fathimahanaan"><img src="https://img.shields.io/badge/Instagram-800020?style=for-the-badge&amp;logo=instagram&amp;logoColor=white" alt="Instagram"/></a>
-<a href="mailto:hanaanfh764@icloud.com"><img src="https://img.shields.io/badge/Email-800020?style=for-the-badge&amp;logo=icloud&amp;logoColor=white" alt="Email"/></a>
+<p align="center">
+  <a href="https://www.linkedin.com/in/fathima-hanaan-fh/"><img src="https://img.shields.io/badge/LinkedIn-Fathima_Hanaan-8ECFF9?style=for-the-badge" alt="LinkedIn: Fathima Hanaan"/></a>
+  <a href="mailto:hanaanfh764@icloud.com"><img src="https://img.shields.io/badge/Email-hanaanfh764@icloud.com-FFA6CB?style=for-the-badge&logo=icloud&logoColor=white" alt="Email: hanaanfh764@icloud.com"/></a>
+  <br/>
+  <sub>Always happy to talk about code, projects or new opportunities.</sub>
+</p>
 
-[Back to top](#top)
+---
 
-</div>
+<p align="center">
+  <br/>
+  <img src="./assets/pause.webp" width="360" alt="Cartoon girl asleep against a giant Pause key. Text says: life on pause"/>
+  <br/><br/>
+  <i>"Romanticising life, one line of code at a time."</i>
+  <br/><br/>
+  <a href="#top"><img src="https://img.shields.io/badge/Back%20to%20the%20Top-2d2d2d?style=for-the-badge&logo=github&logoColor=white" alt="Back to the top"/></a>
+</p>
+
+<img src="./assets/wave.svg" width="100%" alt=""/>
