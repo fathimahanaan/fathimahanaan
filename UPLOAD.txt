@@ -1,0 +1,4 @@
+Upload README.md and the entire assets directory to the root of your GitHub profile repository (fathimahanaan/fathimahanaan).
+Preview the README in GitHub before committing.
+The original email address has been preserved; verify it before publishing.
+The third-party statistics and icon widgets have not been live-tested.
