@@ -27,7 +27,7 @@
 
 ### Hey, I'm Hanaan! 👋
 
-I'm a **software engineer** based in Northern Ireland, with a **First-Class Honours degree in Computing Science** from **Ulster University** and **one year of professional full-stack development experience** at **Tron Digital**.
+I'm a **developer** based in Northern Ireland, with a **First-Class Honours degree in Computing Science** from **Ulster University** and **one year of professional full-stack development experience** at **Tron Digital**.
 
 I enjoy building reliable applications using **React, Angular, TypeScript, Node.js** and **Python**, working across frontend development, backend systems, REST APIs and databases.
 
