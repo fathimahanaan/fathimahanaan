@@ -73,10 +73,8 @@ Away from the screen, I'm usually **skateboarding**, **travelling**, gaming or p
  
 
 <p align="center">
-  <br/>
-  <img src="./assets/pause.webp" width="170" alt="Cartoon girl asleep against a giant Pause key. Text says: life on pause"/>
-  <br/><br/>
-  <i>"Romanticising life, one line of code at a time."</i>
+ 
+  <i>" haha."</i>
   <br/><br/>
 </p>
  
