@@ -79,5 +79,4 @@ Away from the screen, I'm usually **skateboarding**, **travelling**, gaming or p
   <i>"Romanticising life, one line of code at a time."</i>
   <br/><br/>
 </p>
-
-<img src="./assets/wave.svg" width="100%" alt=""/>
+ 
