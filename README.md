@@ -35,17 +35,12 @@ Alongside software engineering, I have practical experience in **AI, machine lea
 
 <br clear="all"/>
 
-<img src="./assets/brain-loading.webp" width="30%" align="right" alt="Cartoon girl with a coffee beside a pile of notes. Text says: brain loading, 2 percent"/>
-
+ 
  
 
 <br clear="all"/>
 
-<p align="left">
-  <a href="https://github.com/fathimahanaan/building-a-LLM-from-scratch">LLM from scratch</a> •
-  <a href="https://github.com/fathimahanaan/AI-and-Computer-Vision">AI and computer vision</a> •
-  <a href="https://github.com/fathimahanaan/carbonFE">Carbon Emission Tracker</a>
-</p>
+ 
 
  
 <a name="what-i-do"></a>
@@ -62,7 +57,7 @@ Alongside software engineering, I have practical experience in **AI, machine lea
 
 <p align="center">
  
-  <i>" haha."</i>
+ 
   <br/><br/>
 </p>
  
