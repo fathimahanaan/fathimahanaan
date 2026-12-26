@@ -37,15 +37,7 @@ Alongside software engineering, I have practical experience in **AI, machine lea
 
 <img src="./assets/brain-loading.webp" width="30%" align="right" alt="Cartoon girl with a coffee beside a pile of notes. Text says: brain loading, 2 percent"/>
 
-### What am I into? ☕
-
-**Software engineering** first. I love turning an idea into something that works, like my **e-learning platform** with live messaging, my **multimedia cloud platform** on Azure, and a **Carbon Emission Tracker** that **forecasts your next seven days**.
-
-Then **AI, machine learning and deep learning**. I took a food photo classifier from **39% to 88% accuracy** using transfer learning, and now I'm learning how ChatGPT-style models work by **building an LLM from scratch**.
-
-I like **networking** too. I've used **Wireshark** to look inside HTTP, DNS, Wi-Fi, 4G and 5G traffic, and I've worked with **Kali Linux**.
-
-Away from the screen, I'm usually **skateboarding**, **travelling**, gaming or playing carrom.
+ 
 
 <br clear="all"/>
 
@@ -55,11 +47,7 @@ Away from the screen, I'm usually **skateboarding**, **travelling**, gaming or p
   <a href="https://github.com/fathimahanaan/carbonFE">Carbon Emission Tracker</a>
 </p>
 
-> [!NOTE]
-> I <b>build first, then dig deeper</b>. If I use something, I want to know <b>why it works</b>, so I take it apart, rebuild a <b>smaller version</b> and keep going until I can <b>explain it simply</b>. That's how I learned to write code that is <b>secure, tested and easy for the next person to read</b>.
-
----
-
+ 
 <a name="what-i-do"></a>
 
 <p align="center">
