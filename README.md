@@ -7,30 +7,18 @@
 </p>
 
 <p align="center">
-  <a href="#about-me"><img src="https://img.shields.io/badge/About-2BBC8A?style=for-the-badge" alt="About"/></a>
-  <a href="#what-i-do"><img src="https://img.shields.io/badge/What_I_Do-2BBC8A?style=for-the-badge" alt="What I Do"/></a>
-  <a href="#github-activity"><img src="https://img.shields.io/badge/Activity-2BBC8A?style=for-the-badge" alt="Activity"/></a>
-  <a href="#contact"><img src="https://img.shields.io/badge/Contact-2BBC8A?style=for-the-badge" alt="Contact"/></a>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=fathimahanaan&label=Profile%20Views&color=2BBC8A&style=for-the-badge" alt="Profile views"/>
-  <img src="https://img.shields.io/github/followers/fathimahanaan?label=Followers&color=2BBC8A&labelColor=1D1F21&style=for-the-badge" alt="Followers"/>
-  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Ffathimahanaan&query=%24.public_repos&label=Repositories&color=2BBC8A&labelColor=1D1F21&style=for-the-badge" alt="Repositories"/>
+  <a href="#about-me"><img src="./assets/link-about.svg" height="54" alt="About"/></a>
+  <a href="#what-i-do"><img src="./assets/link-what-i-do.svg" height="54" alt="What I Do"/></a>
+  <a href="#github-activity"><img src="./assets/link-activity.svg" height="54" alt="Activity"/></a>
+  <a href="#contact"><img src="./assets/link-contact.svg" height="54" alt="Contact"/></a>
 </p>
 
 <a name="contact"></a>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/fathima-hanaan-fh/">
-    <img src="https://img.shields.io/badge/LinkedIn-Fathima_Hanaan-2BBC8A?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1D1F21" alt="LinkedIn"/>
-  </a>
-  <a href="https://instagram.com/fathimahanaan">
-    <img src="https://img.shields.io/badge/Instagram-@fathimahanaan-2BBC8A?style=for-the-badge&logo=instagram&logoColor=white&labelColor=1D1F21" alt="Instagram"/>
-  </a>
-  <a href="mailto:hanaanfh764@icloud.com">
-    <img src="https://img.shields.io/badge/Email-hanaanfh764@icloud.com-2BBC8A?style=for-the-badge&logo=icloud&logoColor=white&labelColor=1D1F21" alt="Email"/>
-  </a>
+  <a href="https://www.linkedin.com/in/fathima-hanaan-fh/"><img src="./assets/link-linkedin.svg" height="46" alt="LinkedIn"/></a>
+  <a href="https://instagram.com/fathimahanaan"><img src="./assets/link-instagram.svg" height="46" alt="Instagram"/></a>
+  <a href="mailto:hanaanfh764@icloud.com"><img src="./assets/link-email.svg" height="46" alt="Email"/></a>
 </p>
 
 <a name="about-me"></a>
@@ -76,5 +64,5 @@ Alongside software engineering, I have practical experience in **AI, machine lea
 ---
 
 <p align="center">
-  <a href="#top"><img src="https://img.shields.io/badge/Back_to_top_↑-2BBC8A?style=for-the-badge" alt="Back to top"/></a>
+  <a href="#top"><img src="./assets/link-back-to-top.svg" height="40" alt="Back to top"/></a>
 </p>
