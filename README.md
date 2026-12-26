@@ -3,7 +3,7 @@
 <code>Hanaan@GitHub:~$ cat README.md</code>
 
 <p align="center">
-  <img src="./assets/banner.webp" width="100%" alt="Hanaan, Developer"/>
+  <img src="./assets/name-banner.svg" width="100%" alt="Fathima Hanaan, Software Engineer. Code, Projects and Something About Me"/>
   <a href="#about-me">About</a> •
   <a href="#what-i-do">What I Do</a> •
   <a href="#github-activity">Activity</a> •
@@ -61,8 +61,6 @@ Alongside software engineering, I have practical experience in **AI, machine lea
   <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=fathimahanaan&theme=transparent" alt="GitHub statistics"/>
   <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=fathimahanaan&theme=transparent&exclude=jupyter%20notebook" alt="Top languages by repository"/>
 </p>
-
- 
 
 ---
 
