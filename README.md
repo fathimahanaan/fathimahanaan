@@ -7,18 +7,18 @@
 </p>
 
 <p align="center">
-  <a href="#about-me"><img src="./assets/link-about.svg" height="38" alt="About"/></a>
-  <a href="#what-i-do"><img src="./assets/link-what-i-do.svg" height="38" alt="What I Do"/></a>
-  <a href="#github-activity"><img src="./assets/link-activity.svg" height="38" alt="Activity"/></a>
-  <a href="#contact"><img src="./assets/link-contact.svg" height="38" alt="Contact"/></a>
+  <a href="#about-me">About</a> •
+  <a href="#what-i-do">What I Do</a> •
+  <a href="#github-activity">Activity</a> •
+  <a href="#contact">Contact</a>
 </p>
 
 <a name="contact"></a>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/fathima-hanaan-fh/"><img src="./assets/link-linkedin.svg" height="34" alt="LinkedIn"/></a>
-  <a href="https://instagram.com/fathimahanaan"><img src="./assets/link-instagram.svg" height="34" alt="Instagram"/></a>
-  <a href="mailto:hanaanfh764@icloud.com"><img src="./assets/link-email.svg" height="34" alt="Email"/></a>
+  <a href="https://www.linkedin.com/in/fathima-hanaan-fh/">LinkedIn</a> •
+  <a href="https://instagram.com/fathimahanaan">Instagram</a> •
+  <a href="mailto:hanaanfh764@icloud.com">Email</a>
 </p>
 
 <a name="about-me"></a>
@@ -64,5 +64,5 @@ Alongside software engineering, I have practical experience in **AI, machine lea
 ---
 
 <p align="center">
-  <a href="#top"><img src="./assets/link-back-to-top.svg" height="30" alt="Back to top"/></a>
+  <a href="#top">Back to top ↑</a>
 </p>
