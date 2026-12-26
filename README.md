@@ -69,6 +69,11 @@ Alongside software engineering, I have practical experience in **AI, machine lea
     <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=fathimahanaan&theme=github-compact&bg_color=0d1117&color=8b949e&line=D9777C&point=7F9AC8&area=true&hide_border=true" alt="GitHub contribution activity"/>
   </a>
 </p>
+### Contribution Activity
+
+<p align="center">
+  <img width="100%" src="https://gitshine.com/graph?username=fathimahanaan&theme=github-compact&line=D9777C&point=7F9AC8&area=true&hide_border=true" alt="GitHub contribution activity"/>
+</p>
 
 ---
 
