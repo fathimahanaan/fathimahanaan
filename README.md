@@ -58,37 +58,15 @@ Alongside software engineering, I have practical experience in **AI, machine lea
 ### GitHub Statistics
 
 <p align="center">
-  <img height="165" align="middle" src="https://github-readme-stats.vercel.app/api?username=fathimahanaan&show_icons=true&hide_title=true&hide_rank=true&include_all_commits=true&count_private=true&bg_color=00000000&icon_color=D9777C&text_color=8b949e&border_color=3d444d&border_radius=8" alt="GitHub statistics"/>
-  <img height="165" align="middle" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fathimahanaan&layout=compact&hide_title=true&hide=jupyter%20notebook&langs_count=6&bg_color=00000000&text_color=8b949e&border_color=3d444d&border_radius=8" alt="Most used languages"/>
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=fathimahanaan&theme=transparent" alt="GitHub statistics"/>
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=fathimahanaan&theme=transparent&exclude=jupyter%20notebook" alt="Top languages by repository"/>
 </p>
 
 ### Contribution Activity
 
 <p align="center">
-  <a href="https://github.com/fathimahanaan">
-    <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=fathimahanaan&theme=github-compact&bg_color=0d1117&color=8b949e&line=D9777C&point=7F9AC8&area=true&hide_border=true" alt="GitHub contribution activity"/>
-  </a>
+  <img width="100%" src="https://gitshine.com/graph?username=fathimahanaan&bg_color=0d1117&color=8b949e&line=D9777C&point=7F9AC8&area=true&area_color=D9777C&hide_border=true" alt="GitHub contribution activity"/>
 </p>
-### Contribution Activity
-
-<p align="center">
-  <img width="100%" src="https://gitshine.com/graph?username=fathimahanaan&theme=github-compact&line=D9777C&point=7F9AC8&area=true&hide_border=true" alt="GitHub contribution activity"/>
-</p>
-<a name="github-activity"></a>
-
-### GitHub Statistics
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=fathimahanaan&show_icons=true&hide_rank=true&include_all_commits=true&count_private=true&title_color=7F9AC8&icon_color=D9777C&text_color=8b949e&bg_color=00000000&border_color=3d444d" alt="GitHub Stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fathimahanaan&layout=compact&langs_count=8&title_color=7F9AC8&text_color=8b949e&bg_color=00000000&border_color=3d444d" alt="Top Languages"/>
-</p>
-
----
-
-<p align="center">
-  <a href="#top">Back to top ↑</a>
-</p>
-
 
 ---
 
