@@ -74,6 +74,21 @@ Alongside software engineering, I have practical experience in **AI, machine lea
 <p align="center">
   <img width="100%" src="https://gitshine.com/graph?username=fathimahanaan&theme=github-compact&line=D9777C&point=7F9AC8&area=true&hide_border=true" alt="GitHub contribution activity"/>
 </p>
+<a name="github-activity"></a>
+
+### GitHub Statistics
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=fathimahanaan&show_icons=true&hide_rank=true&include_all_commits=true&count_private=true&title_color=7F9AC8&icon_color=D9777C&text_color=8b949e&bg_color=00000000&border_color=3d444d" alt="GitHub Stats"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fathimahanaan&layout=compact&langs_count=8&title_color=7F9AC8&text_color=8b949e&bg_color=00000000&border_color=3d444d" alt="Top Languages"/>
+</p>
+
+---
+
+<p align="center">
+  <a href="#top">Back to top ↑</a>
+</p>
+
 
 ---
 
